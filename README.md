@@ -89,7 +89,6 @@ Project Workflow
 7. Created the final dashboard to present business insights.
 
 Key Learnings
-
 - Data cleaning and transformation using Power Query.
 - Creating DAX measures and KPI cards.
 - Designing interactive Power BI dashboards.
@@ -98,7 +97,6 @@ Key Learnings
 - Presenting data in a clear and meaningful way.
 
 Project Files
-
 - "Blinkit-Sales-Analysis.pbix" – Power BI dashboard file.
 - "Blinkit-Dashboard.png" – Dashboard screenshot.
 
